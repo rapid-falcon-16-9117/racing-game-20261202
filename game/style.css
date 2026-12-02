@@ -1,0 +1,30 @@
+/* Ember Ridge Grand Prix — page chrome around the canvas. The game itself is drawn on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #14181f;
+  color: #e0e0e0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #2e7d32;
+  border-radius: 8px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+}
+
+.help {
+  margin: 10px 4px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #b0bec5;
+}
